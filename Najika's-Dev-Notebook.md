@@ -1,1 +1,2 @@
-# Week of 28/1/19
+# Week of 11/2/19
+- We began work on our project plan. This coming week, I should begin to work on a site map and hierarchy, as well as some wireframes for the main query page of Kratylos. These can be used for the project plan. Perhaps when doing the wireframes, I can expand upon the use cases developed previously for our project.  
