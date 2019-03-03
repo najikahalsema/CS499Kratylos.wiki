@@ -1,3 +1,5 @@
+# Week of 25/2/19
+- This week was a little more relaxed after we turned in the project plan. However, we were assigned an architecture assignment for next Monday. I'm feeling a little overwhelmed because I also have an exam tomorrow and my future brother-in-law got married on Saturday, so I haven't had much time to work on it. We will be giving a presentation next Friday, as well, but that's not something I'm concerned about. 
 # Week of 18/2/19
 - We finished the project plan, which included a basic timeline of how we will execute the work required. I also created some wireframes for the main page of Kratylos, and I hope to continue to expand upon those. The query page is a lot to tackle, but I have a few ideas of how that will go. Organising that data and its hierarchy is going to be a challenge to represent from a design standpoint, but I think I can do it. I will have to ask my team members what they think, since they have more experience working with databases than I do. 
 # Week of 11/2/19
