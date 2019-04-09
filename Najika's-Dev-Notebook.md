@@ -1,9 +1,13 @@
 # Week of 8/4/19
 # Week of 1/4 19
-- Fixing bugs
+- We spent a lot of this week debugging. The database itself wasn't displaying properly. Turns out we were missing more files! That wasn't the only issue, though. Some of the code files were linked to files that were either obsolete or didn't exist in our system. Retitling these files seemed to fix some of our problems. Then, we had the issue of lacking administrative privileges, which limited the scope of what we were able to view on our VM. This was fixed over the weekend.
+- We have a coding assignment due next Friday. I'm nervous that we won't have a lot to present, since most of the code we're writing isn't... super extensive. We're literally just adding a few lines of code in a few files. Though we've spent a lot of time on this, it's hard to show people that most of our time was spent navigating through the maze that is Kratylos. So, we'll see what happens. 
 # Week of 25/3/19
+- So, it turns out the scope of our project has shrunk considerably to just working on the database. I'm a little annoyed because the website is pretty tragic to look at, but it's less work for us. I guess I'm just worried that we won't have a lot to present, because Chris and Tiffany both have more experience with databases than I do, and they say it should be pretty easy. The hard part is navigating through all the files. Dr Finkel's setup is super convoluted, so that's the biggest hurdle we'll have to work through. 
 # Week of 18/3/19
+- Our team started to work on the program itself, but we noticed there were a lot of bugs that we couldn't actually fix. We were worried, but after meeting with Dr Finkel, we did a reboot of the system and redownloaded all of the files onto our VM. The reason it wasn't working was because we were apparently missing a lot of crucial files, which confused Dr Finkel quite a bit. Luckily, everything was able to get resolved and we can move forward from here!
 # Week of 4/3/19
+- We gave our presentation on Friday after working on it a bit more. I added some infographics and another wireframe to the presentation to make it more visually interesting. At Presentation U, it was noted that I talked a lot, so we divided the presentation into smaller parts. The presentation itself went fine, I think. I got a little more nervous than I expected. 
 # Week of 25/2/19
 - This week was a little more relaxed after we turned in the project plan. However, we were assigned an architecture assignment for next Monday. I'm feeling a little overwhelmed because I also have an exam tomorrow and my future brother-in-law got married on Saturday, so I haven't had much time to work on it. We will be giving a presentation next Friday, as well, but that's not something I'm concerned about. 
 # Week of 18/2/19
