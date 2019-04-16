@@ -11,4 +11,16 @@
 - The Project Plan was finished, providing us more clarity on what we needed to accomplish and gave us an idea of how the semester would go. I worked on different portions of the document such as the Project Overview, Introduction, and User Case portions but I edited throughout the document and tried to keep the formatting consistent. 
 
 # Week of Feb 25th - Mar 1st
+- We began working on the Architecture Assignment by deciding who could work on which sections and constructing some of the sections based on our work from the Project Plan. 
+
+# Week of Mar 4th - Mar 8th
+- We finished the Architecture Assignment and created a presentation based on the report. I worked on the testing and metrics section of the architecture assignment. We first discussed who should cover which sections in the presentation and made an appointment with PresentationU. We practiced together and then gave our presentation the next day.
+
+# Week of Mar 18th - Mar 22nd
+- We began attempting to set up the application and run it but we could not get it running. We attempted revisiting the steps given from Dr. Finkel on how to set up the server, reinstalling different components, downloading the database again, setting up a new server and adding new files from Dr. Finkel's copy and seeing what would build correctly. We decided to contact Dr. Finkel through email and after discussing some of our issues, we decided we needed to go to his office hours to attempt to find out the issue with our server setup the following week.
+
+# Week of Mar 25th - Mar 29th
+- Tiffany met with Dr. Finkel to figure out what was wrong with the program but it was apparently a decent amount of steps that were not given in the instructions provided and some random files were missing for no apparent reason. We sent some of these files over and Dr. Finkel helped us create some of the other missing files. After a discussion with him, he decided that some of our intentions for the project were not necessary and not what he wanted done to his project. He now wants us to only focus on expanding the hierarchy of the projects within the database, describing the rest of the project as out of our scope.
+
+# Week April 1st - April 5th
 - 
