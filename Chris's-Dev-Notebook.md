@@ -23,4 +23,9 @@
 - Tiffany met with Dr. Finkel to figure out what was wrong with the program but it was apparently a decent amount of steps that were not given in the instructions provided and some random files were missing for no apparent reason. We sent some of these files over and Dr. Finkel helped us create some of the other missing files. After a discussion with him, he decided that some of our intentions for the project were not necessary and not what he wanted done to his project. He now wants us to only focus on expanding the hierarchy of the projects within the database, describing the rest of the project as out of our scope.
 
 # Week April 1st - April 5th
-- 
+- We started to attempt to learn the code in order to see how we can add our changes to the front-end application as we are not familiar with Perl or CGI scripts in general. We also added an html file when you load into the IP address of the server to the home page of the application. Somehow we were still missing some other files but this was a simple fix. It was difficult trying to learn different functions of the program as I have no prior web programming experience and a lot of these files tie together in order to make the website that we have right now. 
+
+# Week April 8th - April 12th
+- This week was a scramble to understand which files work where and how to affect the application to add this extra level of depth for our sponsor. The CGI files use templates to dynamically change the interface and use Perl modules to populate the data tables and provide other functions for the web page. We worked on affecting the project.cgi files to show this level of depth but had a lot of issues with understanding Bootstrap to be able to affect the web page. The coding assignment got delayed and we decided to quit scrambling as much and continue working on a more feasible solution/implementation for our sponsor.
+
+Word Count: 758
