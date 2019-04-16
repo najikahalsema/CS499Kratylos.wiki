@@ -14,19 +14,17 @@ This week we had a stand up meeting with Jeff where we talked about how we were 
 * **February 25 - March 1**  
 This week I worked on fixing the database connection issue, but also started working on actually adding the extra tables and linking the database tables together. This was to aide in making the SQL calls easier. We had a team meeting to discuss what we should present to Dr. Finkel at this time just to give him an update.
 * **March 4 - 8**  
-This week we worked on the Architecture Assignment all week, concluding with the actual presentation. Before the presentation our entire team met in PresentationU to get feedback on how we could make our presentation better. I have really bad public speaking anxiety so I was really worried about not throwing up during the presentation (because that has happened multiple times in my college career). They included tips on how to squeeze what I had to say in between Najika and Chris so that the opportunity for something bad to happen wouldn't arise. 
+This week we worked on the Architecture Assignment all week, concluding with the actual presentation. Before the presentation our entire team met in PresentationU to get feedback on how we could make our presentation better. I have really bad public speaking anxiety so I was really worried about not throwing up during the presentation (because that has happened multiple times in my college career). They included tips on how to squeeze what I had to say in between Najika and Chris so that the opportunity for something bad to happen wouldn't arise. The presentation actually went well, I think.
 * **March 11 - 15**  
 This week was spring break. No real work was done, as could be expected.
 * **March 18 - 22**  
-
+Much of this week was spent trying to "debug" the connection issue by searching through the error logs to see where the connection was actually breaking. I spent so much time on this and just couldn't get anywhere with it because the code for the installation files and the Kratylos website files. We decided at this point that we needed help.
 * **March 25 - 29**  
-
+This week I went to Dr. Finkel's office hours and he worked some magic with his tribal knowledge and the system was set up. I just want it known, that there were things that he couldn't fix either because he didn't know what was going on. 
 * **April 1 - 5**  
-
+At this point we just started trying to understand how the files were connected on the actual Kratylos website files to implement our changes.
 * **April 8 - 12**  
-
-
-
+More to come
 
 
 
