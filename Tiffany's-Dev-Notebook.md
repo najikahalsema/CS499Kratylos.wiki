@@ -10,11 +10,11 @@
 * **February 11 - 15**
 This week we had a team meeting to discuss the project design as well as tackling the ssh connection problems. We are also encountering memory issues, the ../kratylos2/src/ file seems to be coping an entire version of the Kratylos system recursively taking up a large amount of data on the machine. A large part of this week was spent on working on the Ethics Essay individual assignment for CS 499 (individual though, not a team effort). 
 * **February 18 - 22**  
-
+This week we had a stand up meeting with Jeff where we talked about how we were working on the ssh connection still, but figured out that using the university email address wasn't allowing the permissions we needed to establish a ssh (even though we started the account and the VM, we still didn't have admin privileges). I rebooted the machine with a different account under my personal email and the problem was solved (thanks UK). After installing the system again I encountered a database connection problem, then decided it was a problem for next week Tiffany. After this, our team worked on the Project Plan assignment, this took a good chunk of the week to complete.
 * **February 25 - March 1**  
-
+This week I worked on fixing the database connection issue, but also started working on actually adding the extra tables and linking the database tables together. This was to aide in making the SQL calls easier. We had a team meeting to discuss what we should present to Dr. Finkel at this time just to give him an update.
 * **March 4 - 8**  
-
+This week we worked on the Architecture Assignment all week, concluding with the actual presentation. Before the presentation our entire team met in PresentationU to get feedback on how we could make our presentation better. I have really bad public speaking anxiety so I was really worried about not throwing up during the presentation (because that has happened multiple times in my college career). They included tips on how to squeeze what I had to say in between Najika and Chris so that the opportunity for something bad to happen wouldn't arise. 
 * **March 11 - 15**  
 This week was spring break. No real work was done, as could be expected.
 * **March 18 - 22**  
